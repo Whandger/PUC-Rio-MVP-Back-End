@@ -121,6 +121,28 @@ http://127.0.0.1:5000/docs/
 
 ---
 
+### Ambiente virtual (venv)
+
+O projeto utiliza um **ambiente virtual Python** para isolar dependências.  
+
+Para criar e ativar o ambiente:
+
+```bash
+python -m venv venv
+# Windows
+venv\Scripts\activate
+# Linux / Mac
+source venv/bin/activate
+
+## 📂 Arquivos ignorados pelo Git
+
+O repositório ignora automaticamente:
+
+- `.env` – variáveis de ambiente
+- `venv/` – ambiente virtual
+- `__pycache__/` – arquivos compilados do Python
+- `database.db` – banco de dados SQLite local
+
 ## 🔗 Endpoints principais
 
 ### 📥 Criar treino
