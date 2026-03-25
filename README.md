@@ -133,15 +133,16 @@ python -m venv venv
 venv\Scripts\activate
 # Linux / Mac
 source venv/bin/activate
-
+```
 ## 📂 Arquivos ignorados pelo Git
 
 O repositório ignora automaticamente:
-
+```
 - `.env` – variáveis de ambiente
 - `venv/` – ambiente virtual
 - `__pycache__/` – arquivos compilados do Python
 - `database.db` – banco de dados SQLite local
+```
 
 ## 🔗 Endpoints principais
 
